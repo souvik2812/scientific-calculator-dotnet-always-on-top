@@ -1,7 +1,7 @@
 <!-- NAV_START -->
-> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik-dey-28/scientific-calculator-dotnet-always-on-top/tree/main) | [📥 `downloads` Branch](https://github.com/souvik-dey-28/scientific-calculator-dotnet-always-on-top/tree/downloads) | [📦 Release Assets](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1) | [🌐 Live App](https://souvik-dey-28.github.io/tcs-scientific-calculator-desktop/) | [📖 `DOWNLOAD.md`](https://github.com/souvik-dey-28/scientific-calculator-dotnet-always-on-top/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik-dey-28/TCS-Scientific-Calculator)
+> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik2812/scientific-calculator-dotnet-always-on-top/tree/main) | [📥 `downloads` Branch](https://github.com/souvik2812/scientific-calculator-dotnet-always-on-top/tree/downloads) | [📦 Release Assets](https://github.com/souvik2812/TCS-Scientific-Calculator/releases/tag/v1.0.1) | [🌐 Live App](https://souvik2812.github.io/tcs-scientific-calculator-desktop/) | [📖 `DOWNLOAD.md`](https://github.com/souvik2812/scientific-calculator-dotnet-always-on-top/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik2812/TCS-Scientific-Calculator)
 >
-> **Direct Platform Downloads:** [⬇️ Windows Portable Always-on-Top (.EXE, 133.29 MB)](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) · [🌐 Open Live Online](https://souvik-dey-28.github.io/tcs-scientific-calculator-desktop/)
+> **Direct Platform Downloads:** [⬇️ Windows Portable Always-on-Top (.EXE, 133.29 MB)](https://github.com/souvik2812/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) · [🌐 Open Live Online](https://souvik2812.github.io/tcs-scientific-calculator-desktop/)
 <!-- NAV_END -->
 
 # Scientific Calculator — Always on Top (.NET 10 WPF — Windows PC)
@@ -77,13 +77,14 @@ scientific-calculator-dotnet-always-on-top/
 
 
 
+
 ## Platform Downloads & Release Assets
 
-- **This Platform's Release Page**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/tag/v1.0.1)
-- **`downloads` Branch**: [https://github.com/souvik-dey-28/scientific-calculator-dotnet-always-on-top/tree/downloads](https://github.com/souvik-dey-28/scientific-calculator-dotnet-always-on-top/tree/downloads)
-- **All-Platforms Hub Releases**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases)
+- **This Platform's Release Page**: [https://github.com/souvik2812/TCS-Scientific-Calculator/releases/tag/v1.0.1](https://github.com/souvik2812/TCS-Scientific-Calculator/releases/tag/v1.0.1)
+- **`downloads` Branch**: [https://github.com/souvik2812/scientific-calculator-dotnet-always-on-top/tree/downloads](https://github.com/souvik2812/scientific-calculator-dotnet-always-on-top/tree/downloads)
+- **All-Platforms Hub Releases**: [https://github.com/souvik2812/TCS-Scientific-Calculator/releases](https://github.com/souvik2812/TCS-Scientific-Calculator/releases)
 
 | Download | File / Hosting | Link |
 | :--- | :--- | :--- |
-| Live Online App | GitHub Pages | [Open Live App](https://souvik-dey-28.github.io/tcs-scientific-calculator-desktop/) |
-| Windows Portable Always-on-Top (.EXE, 133.29 MB) | `TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe` | [Download from Release](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) |
+| Live Online App | GitHub Pages | [Open Live App](https://souvik2812.github.io/tcs-scientific-calculator-desktop/) |
+| Windows Portable Always-on-Top (.EXE, 133.29 MB) | `TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe` | [Download from Release](https://github.com/souvik2812/TCS-Scientific-Calculator/releases/download/v1.0.1/TCS-Scientific-Calculator-Portable-1.0.1-win-x64.exe) |
